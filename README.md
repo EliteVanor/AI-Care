@@ -6,6 +6,8 @@ AI Care watches an ordinary home security camera and alerts family members when 
 
 *Detection and tracking running on an EZVIZ C6N camera in a demo home. This clip is cut from the [84-second product video](https://drive.google.com/file/d/1XsUv4ArhJHU86zOnvMnleL_Tn-NE_Ukd/view).*
 
+> **About this repo:** AI Care is 2022 to 2023 team work. I assembled this repository in 2026 from the team's original files, with AI assistance (Claude Code). No model, training or tracking code was changed: the notebooks are the 2022 originals, with only an API key removed.
+
 ## Why
 
 - Vietnam had 11.4 million people over 60 in 2021, and a growing share of them live alone or with only a spouse.
