@@ -74,7 +74,7 @@ The fall results show the main trade-off. A larger N catches more falls (9/10 at
 
 ## Field deployment
 
-The team installed **12 cameras**: 3 in two partner nursing homes (Diên Hồng and Orihome) and 9 in partner households. A doctor (Dr. Đặng Thủy) advised on the medical side.
+The team installed **12 cameras**: 3 in two partner nursing homes (Diên Hồng and Orihome) and 9 partner households (1 in each household). A doctor (Dr. Đặng Thủy) advised on the medical side.
 
 ## My role
 
