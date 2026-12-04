@@ -90,7 +90,7 @@ I was on the AI team while in high school. My work covered the data, the field w
 
 - **2nd prize, Vietnam Social Challenger Sunny 2022** ([photo](docs/assets/recognition/vscs-2022-second-prize.jpg)). The 6-month incubation program was run by the Institute for Innovation and Development and The Happiness Foundation (SK Group). AI Care received 900 USD in round 1 and 1,200 USD in round 2 ([participation certificate](docs/assets/recognition/vscs-2022-participation-certificate.jpg)).
 - **Top 20, GBA Business Challenge**, German Business Association in Vietnam ([list](docs/assets/recognition/gba-business-challenge-top20.jpg)).
-- **Research paper** on the method, written for the RIVF 2022 conference ([PDF](docs/paper.pdf)).
+- **Research paper** ([PDF](docs/paper.pdf)).
 
 ## Repository layout
 
