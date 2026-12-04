@@ -83,7 +83,7 @@ I was on the AI team while in high school. My work covered the data, the field w
 - **Data labeling.** I labeled images for the detection and posture datasets.
 - **Data collection.** I acted out abnormal behaviors and recorded parts of the dataset.
 - **Field partnerships.** I visited partner households and nursing homes with the team. I explained the system to them and helped set up the collaboration agreements that let us install the cameras.
-- **Pipeline decisions.** I joined the meetings where we chose the models and the pipeline, and I reviewed code with the team. The code in this repo and in the tracking fork was written by my teammates.
+- **Pipeline decisions & Parameter tuning.** Discussed in meetings to chose the models and the pipeline; reviewed code and hyperparameter tuning with the team. The code in this repo and in the tracking fork was written by my teammates.
 - **Pitching.** I presented with the team at competitions.
 
 ## Recognition
